@@ -81,15 +81,15 @@ Shigureは画像のようなROSパッケージ構成となっています。
 
 ### 基幹システムパッケージ
 前節のShigure Coreにあたるパッケージです。
-現運用(ref: [環境](./environment.md))は1台のサーバで動作していますが、複数のサーバに分散させて動作させることも可能です。
+現運用(ref: [環境](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/Environment))は1台のサーバで動作していますが、複数のサーバに分散させて動作させることも可能です。
 
 ### RealSenseカメラパッケージ
 前節のShigure Inputにあたるパッケージです。
 
 ### 人物領域検出パッケージ
 前節のShigure Pluginにあたるパッケージです。
-動作にはGPUを搭載したサーバが必要です(ref: [環境](./environment.md))。
+動作にはGPUを搭載したサーバが必要です(ref: [環境](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/Environment))。
 
 ### 人物骨格検出パッケージ
 前節のShigure Pluginにあたるパッケージです。
-動作にはGPUを搭載したサーバが必要です(ref: [環境](./environment.md))。
+動作にはGPUを搭載したサーバが必要です(ref: [環境](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/Environment))。
