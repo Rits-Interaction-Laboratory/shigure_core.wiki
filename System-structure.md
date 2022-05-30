@@ -79,6 +79,9 @@ Shigureは大きく4つの構成に分けられます。
 ![ROS Package](https://user-images.githubusercontent.com/64585615/170473243-7a40651b-9e51-4142-b57c-cf4c7cf927ed.png)
 Shigureは画像のようなROSパッケージ構成となっています。
 
+![Shigure rqtgraph](https://user-images.githubusercontent.com/64585615/170938172-0c44a207-7aaf-48d1-b461-aeee679bdc63.png)
+実行時の各ノードは上記のようにつながっています。
+
 ### 基幹システムパッケージ
 前節のShigure Coreにあたるパッケージです。
 現運用(ref: [環境](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/Environment))は1台のサーバで動作していますが、複数のサーバに分散させて動作させることも可能です。
