@@ -11,6 +11,7 @@ shigure_core
 ├── shigure_core
 │   ├── db
 │   ├── enum
+|   ├── launch
 │   ├── nodes
 │   │   ├── xxx
 │   │   ├── common_model
@@ -33,6 +34,9 @@ shigure_core
 
 ### shigure_core/shigure_core/enum
 * 定数が定義されたコード群です。
+
+### shigure_core/shigure_core/launch
+* 複数のノードを同時に起動するための処理が実装されたコード群です。
 
 ### shigure_core/shigure_core/nodes/node_xxx.py
 * ノードの定義がされたコード群です。
