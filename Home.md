@@ -7,3 +7,5 @@ shigure_core wikiへようこそ!
 - [システム構成について](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/System-structure)
 
 - [ソースコード構成について](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/Code-structure)
+
+- [Shigureのテスト](https://github.com/Rits-Interaction-Laboratory/shigure_core/wiki/Shigure-tests)
