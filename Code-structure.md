@@ -5,9 +5,10 @@
 ```
 shigure_core
 ├── resource
-│   └── db
-│       ├── docker-compose.yml
-│       └── migration
+│   ├── db
+│   │   ├── docker-compose.yml
+│   │   └── migration
+│   └── network
 ├── shigure_core
 │   ├── db
 │   ├── enum
@@ -28,6 +29,10 @@ shigure_core
 ### shigure_core/resource/db
 * イベントのメタデータ保存に必要なDBの設定が書かれています。
 * とくに `shigure_core/resource/db/migration` はDBのテーブル定義が書かれています。
+
+### shigure_core/resource/network
+* ノード起動時に必要なネットワークに関する設定が書かれています。
+* launchファイルからの起動では, 自動で読み込むように設定しています。
 
 ### shigure_core/shigure_core/db
 * DBにアクセスするためのコード群です。
