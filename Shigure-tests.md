@@ -11,7 +11,7 @@ git clone git@github.com:Rits-Interaction-Laboratory/shigure_core.git
 shigure_coreのビルド
 ```shell
 cd ~/ros2_ws
-colcon build --packages-select shigure_core
+colcon build --packages-select shigure_core shigure_core_msgs
 ```
 
 shigure_coreの実行(bg_subtraction ~ contact_detection)
