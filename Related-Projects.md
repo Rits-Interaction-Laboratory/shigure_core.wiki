@@ -43,3 +43,8 @@ Shigureで得た情報を基に、Mixed Reality空間で室内で起こったイ
 また、MR HMD上でイベント閲覧、仮想操作を行うために作成しているリポジトリは以下になります。
 
 - [ASA_Human_View](https://github.com/Rits-Interaction-Laboratory/ASA_Human_View)
+
+## 各機能を利用する際の補助ツール
+Shigureの機能が多くなってきたため、これらを起動するためのシェルスクリプトを用意しました。 <br>
+
+- [shigure_tools](https://github.com/Rits-Interaction-Laboratory/shigure_tools)
