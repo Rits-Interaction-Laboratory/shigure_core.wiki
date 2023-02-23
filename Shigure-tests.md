@@ -49,7 +49,10 @@ MySQLへの接続確認 <br>
 mysql -h 127.0.0.1 -P 3306 -u shigure -p
 ```
 
-
+データをエクスポートする <br>
+```shell
+ docker exec -it db_db_1 mysqldump shigure -u shigure -pshigure > ファイル名.sql
+```
 
 
 
