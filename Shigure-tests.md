@@ -51,8 +51,18 @@ mysql -h 127.0.0.1 -P 3306 -u shigure -p
 
 データをエクスポートする <br>
 ```shell
- docker exec -it db_db_1 mysqldump shigure -u shigure -pshigure > ファイル名.sql
+ docker exec -it db_db_1 mysqldump shigure -u shigure -pshigure --no-tablespaces --single-transaction > ファイル名.sql
 ```
 
+1行目に
+```
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+```
+が入っている場合は1行目のみ削除
+
+データをインポートする <br>
+```shell
+docker exec -i db_db_1 mysql shigure -u shigure -pshigure < ファイル名.sql
+```
 
 
